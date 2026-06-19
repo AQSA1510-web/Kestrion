@@ -1,0 +1,28 @@
+{
+  "compny-helpdesk.com": {
+    "registered_days_ago": 3,
+    "is_typosquat": true,
+    "typosquat_of": "company-helpdesk.com",
+    "threat_score": 95,
+    "known_phishing": true
+  },
+  "compny-secure-login.net": {
+    "registered_days_ago": 3,
+    "is_typosquat": true,
+    "typosquat_of": "company-secure-login.com",
+    "threat_score": 98,
+    "known_phishing": true
+  },
+  "company-helpdesk.com": {
+    "registered_days_ago": 1825,
+    "is_typosquat": false,
+    "threat_score": 0,
+    "known_phishing": false
+  },
+  "google.com": {
+    "registered_days_ago": 10000,
+    "is_typosquat": false,
+    "threat_score": 0,
+    "known_phishing": false
+  }
+}

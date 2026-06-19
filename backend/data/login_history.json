@@ -1,0 +1,22 @@
+{
+  "jane.doe@company.com": {
+    "usual_locations": ["Karachi, Pakistan", "Lahore, Pakistan"],
+    "recent_logins": [
+      {"timestamp": "2026-06-13T08:45:00Z", "location": "Karachi, Pakistan", "device": "Windows PC", "success": true},
+      {"timestamp": "2026-06-12T09:10:00Z", "location": "Karachi, Pakistan", "device": "Windows PC", "success": true},
+      {"timestamp": "2026-06-11T08:55:00Z", "location": "Lahore, Pakistan", "device": "MacBook", "success": true},
+      {"timestamp": "2026-06-13T09:12:00Z", "location": "Lagos, Nigeria", "device": "Unknown", "success": true}
+    ],
+    "suspicious_clicks": 1,
+    "mfa_enabled": false
+  },
+  "john.smith@company.com": {
+    "usual_locations": ["London, UK"],
+    "recent_logins": [
+      {"timestamp": "2026-06-13T07:30:00Z", "location": "London, UK", "device": "MacBook", "success": true},
+      {"timestamp": "2026-06-12T07:45:00Z", "location": "London, UK", "device": "MacBook", "success": true}
+    ],
+    "suspicious_clicks": 0,
+    "mfa_enabled": true
+  }
+}
