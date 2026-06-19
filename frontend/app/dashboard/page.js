@@ -253,7 +253,7 @@ export default function CommandCenter() {
     setApproved(false);
     setStatus("ANALYZING");
     try {
-      const res = await fetch("http://localhost:8000/investigate", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/investigate`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -279,7 +279,7 @@ export default function CommandCenter() {
     if (!result) return;
     setApproved(true);
     setStatus("APPROVED");
-    await fetch("http://localhost:8000/approve", {
+    await fetch(`${process.env.NEXT_PUBLIC_API_URL}/approve`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ incident_id: result.incident_id, approved: true, approver: "Security Team" })
